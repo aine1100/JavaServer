@@ -75,13 +75,7 @@
                                     </includes>
                                 </filter>
                             </filters>
-                            <archive>
-                                <manifest>
-                                    <mainClass>MinaTest.Main</mainClass>
-                                </manifest>
-
-                            </archive>
-                        </configuration>
+                              </configuration>
                     </execution>
                 </executions>
             </plugin>
